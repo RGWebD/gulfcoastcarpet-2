@@ -1,0 +1,50 @@
+
+/* ===== Gulf Coast Carpet & Upholstery: gulf-blue + sunshine character ===== */
+:root{--sun:#ffd21f;--wave:#1f9bd1}
+h1,h2,h3{letter-spacing:.01em}
+h1{text-shadow:0 3px 0 rgba(0,0,0,.25)}
+.wordmark i{font-family:"Pacifico",cursive;text-transform:none;font-size:1.15em}
+/* 1. bubbly sunshine buttons with a wave underline */
+.btn{border-radius:14px 14px 22px 22px;box-shadow:0 6px 0 #c9a200,0 14px 30px rgba(255,210,31,.25);color:#06304f}
+.btn:hover{transform:translateY(-3px);box-shadow:0 9px 0 #c9a200,0 18px 34px rgba(255,210,31,.35)}
+.btn:active{transform:translateY(2px);box-shadow:0 3px 0 #c9a200}
+.btn-ghost{box-shadow:none;color:inherit}.btn-ghost:hover{box-shadow:none}
+/* 2. hero: deep gulf gradient, portrait photo kept crisp on the right of wide screens */
+.hero-shade{background:linear-gradient(90deg,rgba(6,48,79,.94) 0%,rgba(6,48,79,.82) 42%,rgba(6,48,79,.35) 70%,rgba(6,48,79,.15) 100%),linear-gradient(180deg,rgba(6,48,79,.55),transparent 30%,rgba(6,48,79,.8) 100%)}
+@media (min-width:900px){.hero-bg img{object-position:72% 60%}}
+.hero::after,.phero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:54px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 54' preserveAspectRatio='none'%3E%3Cpath d='M0 30c150-30 300-30 450 0s300 30 450 0 300-30 300 0V54H0z' fill='%23f2f9fc'/%3E%3C/svg%3E") center/100% 100% no-repeat;pointer-events:none;z-index:2}
+.phero{position:relative}
+/* 3. photo frames: rounded, sky-blue rim like a pool tile edge */
+.card,.svc-ph,.frame{border-radius:26px;overflow:hidden}
+.card{border:3px solid color-mix(in srgb,var(--brand) 35%,#fff);box-shadow:0 18px 40px rgba(6,48,79,.12);background:#fff}
+.svc-ph{border:4px solid color-mix(in srgb,var(--brand) 45%,#fff);box-shadow:0 16px 36px rgba(6,48,79,.16)}
+.frame{border:6px solid #fff;outline:3px solid var(--brand);box-shadow:0 20px 44px rgba(6,48,79,.18)}
+.card-b h3{color:var(--bg)}
+/* 4. marquee as a sunshine band */
+.marq{background:var(--sun);color:#06304f;transform:rotate(-1deg) scale(1.02);box-shadow:0 10px 30px rgba(6,48,79,.15)}
+.marq span{font-family:var(--fd);letter-spacing:.04em}
+/* 5. stats as bubbles */
+.stat{border-radius:28px;background:rgba(255,255,255,.06);border:2px solid rgba(255,210,31,.35)}
+/* signature: wand pass */
+.sig{background:linear-gradient(180deg,#e3f3fb,#f2f9fc)}
+.sig-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:center}
+.sig-steps{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sig-steps li{display:flex;align-items:center;gap:10px;font-weight:700;background:#fff;border-radius:14px;padding:10px 14px;border:2px solid #cfe9f5}
+.sig-steps b{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--sun);color:#06304f;font-family:var(--fd);font-weight:400}
+.wand{--x:18%;position:relative;aspect-ratio:4/3;border-radius:30px;overflow:hidden;border:6px solid #fff;outline:3px solid var(--brand);box-shadow:0 26px 50px rgba(6,48,79,.22);touch-action:pan-y;background:#b9a98c}
+.wand-dirty,.wand-clean{position:absolute;inset:0}
+.wand-dirty{background:
+ radial-gradient(ellipse at 30% 40%,rgba(60,45,25,.55),transparent 22%),radial-gradient(ellipse at 70% 65%,rgba(50,40,20,.5),transparent 18%),radial-gradient(ellipse at 55% 20%,rgba(70,55,30,.4),transparent 15%),
+ repeating-linear-gradient(90deg,#a8987a 0 6px,#a08f72 6px 12px)}
+.wand-clean{background:
+ repeating-linear-gradient(100deg,rgba(255,255,255,.22) 0 26px,rgba(0,0,0,.05) 26px 52px),
+ repeating-linear-gradient(90deg,#e9dcc0 0 6px,#e2d3b4 6px 12px);
+ clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+.wand-head{position:absolute;top:0;bottom:0;left:var(--x);width:0;pointer-events:none}
+.wand-head::before{content:"";position:absolute;top:0;bottom:0;left:-3px;width:6px;background:linear-gradient(#bfe9ff,#fff,#bfe9ff);box-shadow:0 0 24px rgba(120,210,255,.9)}
+.wand-head span{position:absolute;left:50%;top:50%;width:150px;height:46px;transform:translate(-50%,-50%);border-radius:14px;background:linear-gradient(180deg,#2fb2e6,#0d6fa3);border:3px solid #fff;box-shadow:0 8px 20px rgba(0,0,0,.3)}
+.wand-head span::after{content:"";position:absolute;left:50%;top:-70px;width:12px;height:72px;transform:translateX(-50%) rotate(18deg);transform-origin:bottom;background:linear-gradient(90deg,#cfd8de,#8c9aa3);border-radius:6px}
+.wand-range{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.wand:focus-within{outline-color:var(--sun)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (max-width:860px){.sig-grid{grid-template-columns:1fr;gap:28px}.sig-steps{grid-template-columns:1fr 1fr}}

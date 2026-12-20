@@ -1,0 +1,57 @@
+{
+ "p01": {
+  "w": 1500,
+  "h": 2000,
+  "widths": [
+   800,
+   1500
+  ],
+  "alt": "Clean light tile kitchen floor with fresh grout lines",
+  "src": "raw/01.jpg"
+ },
+ "p02": {
+  "w": 800,
+  "h": 800,
+  "widths": [
+   800
+  ],
+  "alt": "Bright open living area with polished tile floors",
+  "src": "raw/03.jpg"
+ },
+ "p03": {
+  "w": 720,
+  "h": 540,
+  "widths": [
+   800
+  ],
+  "alt": "Truck-mounted cleaning vans with hoses at a condo building",
+  "src": "raw/02.jpg"
+ },
+ "p04": {
+  "w": 720,
+  "h": 960,
+  "widths": [
+   800
+  ],
+  "alt": "Cleaned floral outdoor cushions",
+  "src": "raw/04.jpg"
+ },
+ "p05": {
+  "w": 720,
+  "h": 960,
+  "widths": [
+   800
+  ],
+  "alt": "Outdoor cushions before cleaning with dirt and mildew",
+  "src": "raw/05.jpg"
+ },
+ "p06": {
+  "w": 720,
+  "h": 720,
+  "widths": [
+   800
+  ],
+  "alt": "Rotary tile cleaner working along a patterned tile border",
+  "src": "raw/08.jpg"
+ }
+}

@@ -11,7 +11,8 @@ if(it){let seen=false;try{seen=sessionStorage.getItem('rgIntro')}catch(e){}
   const finish=()=>{if(gone)return;gone=true;it.style.display='none';it.remove();document.body.style.overflow='';
     requestAnimationFrame(()=>requestAnimationFrame(()=>{root.classList.remove('intro-on');document.dispatchEvent(new Event('intro:done'))}))};
   const wipe=()=>{if(done)return;done=true;it.classList.add('go');let ended=false;
-    const onEnd=e=>{if(ended||e.target!==it.querySelector('.intro-a'))return;ended=true;finish()};
+    const onEnd=e=>{if(ended||e.target!==it.querySelector('.intro-a'))return;if(e.type==='transitionend'&&e.propertyName!=='clip-path'&&e.propertyName!=='transform')return;ended=true;finish()};
+    const ln=it.querySelector('.intro-line');if(ln&&it.classList.contains('intro-pour'))ln.addEventListener('transitionend',e=>{if(ended||e.propertyName!=='transform')return;ended=true;finish()});
     it.addEventListener('transitionend',onEnd);it.addEventListener('animationend',onEnd);
     setTimeout(finish,1150)};
   const end=()=>{if(done)return;clearTimeout(t);

@@ -1,16 +1,24 @@
-# Business Name LLC
-> One or two sentences in the owner's own voice.
+# Gulf Coast Carpet and Upholstery Cleaning
+> When you call us, you get the owner or a family member. Truck-mounted hot water extraction for homes and businesses across Fort Myers, Lee and Collier Counties.
 
-- Phone: (904) 555-0100
-- Location: Satsuma, FL
-- Hours: Mo 08:00-17:00; Tu 08:00-17:00; We 08:00-17:00; Th 08:00-17:00; Fr 08:00-17:00
-- Google profile: https://www.google.com/maps?cid=0000000000000000000
+- Phone: (239) 482-6663
+- Email: gulfcoastcarpetcleaning@comcast.net
+- Location: 13300 S Cleveland Ave, Fort Myers, FL
+- Hours: Not listed
+- Google profile: https://www.google.com/maps?cid=17704487993703747143
+- Service area: Fort Myers, Lee County, Collier County
 
 ## Services
-- Service one: One-line summary in their words.
+- Carpet & Rug Cleaning: Hot water extraction that leaves carpet barely damp, with free deodorizer.
+- Upholstery & Fabric Cleaning: Every seat cleaned front, back and sides, with both sides of reversible cushions.
+- Tile & Grout Cleaning: Ceramic, porcelain, natural stone and marble restored, with grout sealing available.
+- Stain & Pet Odor Removal: Tough stains and pet odors handled with a complete line of pet-odor elimination steps.
+- Fabric Protection: Scotchguarding for carpets and upholstery so they stay cleaner, fresher and brighter longer.
 
 ## Pages
-- https://rgwebd.github.io/businessname-demo/
-- https://rgwebd.github.io/businessname-demo/services.html
-- https://rgwebd.github.io/businessname-demo/about.html
-- https://rgwebd.github.io/businessname-demo/contact.html
+- https://rgwebd.github.io/gulfcoastcarpet-2/
+- https://rgwebd.github.io/gulfcoastcarpet-2/services.html
+- https://rgwebd.github.io/gulfcoastcarpet-2/about.html
+- https://rgwebd.github.io/gulfcoastcarpet-2/contact.html
+- https://rgwebd.github.io/gulfcoastcarpet-2/reviews.html
+- https://rgwebd.github.io/gulfcoastcarpet-2/faq.html
